@@ -54,7 +54,7 @@ NEW_PAGES = [
     path="upholstery/chair-reupholstery-miami", kind="service", service="Chair reupholstery",
     parent=("Upholstery", "/upholstery/"), crumb="Chair Reupholstery",
     title="Dining Chair Reupholstery in Miami | Chair Upholstery | MIAN",
-    desc="Dining chair reupholstery and chair upholstery in Miami: dining chairs, armchairs, wingbacks and vintage chairs, one piece or a full set. Free quote in 24h. Se habla español.",
+    desc="Dining chair reupholstery and chair upholstery in Miami: dining chairs, armchairs, wingbacks and vintage chairs, one piece or a full set. Free quote in 24h.",
     eyebrow="Upholstery · Chairs",
     h1="Dining Chair Reupholstery &amp; Chair Upholstery in Miami",
     lede="Dining chairs, armchairs, wingbacks and vintage pieces, one chair or a full set, rebuilt in our Miami workshop. Pickup and delivery available, plus a free quote within 24 hours.",

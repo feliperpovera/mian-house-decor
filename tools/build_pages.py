@@ -408,7 +408,7 @@ PAGES = [
   dict(
     path="commercial", kind="service", service="Commercial upholstery",
     title="Commercial Upholstery in Miami | Restaurants, Hotels &amp; Offices | MIAN",
-    desc="Commercial upholstery in Miami-Dade: restaurant banquettes and booths, dining chairs, hotel and office seating, marine cushions. Contract-grade fabrics. Free quote in 24h.",
+    desc="Commercial upholstery in Miami-Dade: restaurant booths and banquettes, dining chairs, hotel and office seating, marine cushions. Contract-grade fabrics.",
     eyebrow="Commercial · Miami-Dade",
     h1="Commercial Upholstery in Miami",
     lede="We upholster banquettes, booths, dining chairs and lounge seating with contract-grade fabrics and durable foam, made in our Miami workshop. Free quote in 24 hours.",
