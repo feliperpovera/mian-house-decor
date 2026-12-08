@@ -909,7 +909,7 @@ HOME_META += [
   ('"description": "Custom pieces built to your dimensions."', '"description": "Piezas hechas a tus medidas."'),
   ('"description": "New fabric and new foam on your existing frame."', '"description": "Tela y espuma nuevas sobre tu estructura."'),
 ]
-HOME_DESC = "Tapicería de muebles en Miami: sofás, sillas, cojines y cortinas. Cotización gratis en 24 horas."
+HOME_DESC = "Taller de tapicería en Miami: retapizado de sofás y sillas, cojines y cortinas a medida hechos en nuestro propio taller. Cotización gratis en 24 horas."
 HOME_EXTRA = """<section class="section"><div class="wrap"><div class="prose rv">
 <h2>Retapizar sofás</h2>
 <p>Retapizar un sofá conserva la estructura y cambia la tela y la espuma, desde un sofá de dos puestos hasta un seccional. Envía una foto y te decimos si vale la pena. <a href="/es/tapiceria/tapizar-sofa-miami/">Ver cómo tapizar tu sofá en Miami</a>.</p>

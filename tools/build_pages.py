@@ -738,6 +738,7 @@ def render(pg):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}/assets/img/{img}">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 {ICONS}
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css">
