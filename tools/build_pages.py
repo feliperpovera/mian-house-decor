@@ -14,7 +14,17 @@ PHONE_HREF = "tel:+17863488650"
 SMS_HREF = "sms:+17863488650?&amp;body=Hi%20MIAN%20House%20%26%20Decor%2C%20I%27d%20like%20a%20free%20quote."
 WA_HREF = "https://wa.me/17863488650?text=Hi%20MIAN%20House%20%26%20Decor%2C%20I%27d%20like%20a%20free%20quote."
 
-src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+from reviews import GOOGLE_REVIEWS as REV_N, GOOGLE_RATING as REV_R
+
+# The home page is hand-edited; keep its Google rating/count in sync with tools/reviews.py.
+_home = os.path.join(ROOT, "index.html")
+src = open(_home, encoding="utf-8").read()
+for pat, rep in ((r'<b>[\d.]+</b> · \d+ Google reviews', f'<b>{REV_R}</b> · {REV_N} Google reviews'),
+                 (r'[\d.]+ out of 5 from \d+ reviews on Google', f'{REV_R} out of 5 from {REV_N} reviews on Google'),
+                 (r'("ratingValue": )"[\d.]+",(\s*"reviewCount": )"\d+"', rf'\1"{REV_R}",\2"{REV_N}"')):
+    src, n = re.subn(pat, rep, src)
+    assert n, pat
+open(_home, "w", encoding="utf-8").write(src)
 
 
 def block(start, end):
@@ -686,7 +696,7 @@ def render(pg):
             "".join(f'<figure class="rv{" rv-d"+str(i) if i else ""}"><img src="/assets/img/{f}" alt="{a}" loading="lazy" width="825" height="1100"></figure>'
                     for i, (f, a) in enumerate(pg["gallery"])) + "</div></div></section>"
 
-    reviews = '<section class="section"><div class="wrap"><div class="head head--c rv"><h2>What Miami <span class="hl">says</span></h2><p class="lede">4.7 out of 5 from 12 reviews on Google.</p></div><div class="revs">' + \
+    reviews = '<section class="section"><div class="wrap"><div class="head head--c rv"><h2>What Miami <span class="hl">says</span></h2><p class="lede">' + f'{REV_R} out of 5 from {REV_N} reviews on Google.' + '</p></div><div class="revs">' + \
         "".join(f'<article class="rev rv{" rv-d"+str(i) if i else ""}"><div class="rev__stars" aria-label="5 out of 5 stars">★★★★★</div><p class="rev__q">“{html.escape(t)}”</p><p class="rev__by"><b>{n}</b>Google review</p></article>'
                 for i, (n, t) in enumerate(REVIEWS)) + \
         f'</div><div class="revs__cta"><a class="btn btn--ghost" href="{GBP}" target="_blank" rel="noopener">Read all reviews on Google</a></div></div></section>'
@@ -765,7 +775,7 @@ def render(pg):
           <a class="btn btn--lg btn--ghost" href="{PHONE_HREF}" data-cta="call">{SVG_TEL} (786) 348-8650</a>
         </div>
         <div class="hero__trust">
-          <a class="hero__rating" href="{GBP}" target="_blank" rel="noopener"><span class="stars">★★★★★</span> <b>4.7</b> · 12 Google reviews</a>
+          <a class="hero__rating" href="{GBP}" target="_blank" rel="noopener"><span class="stars">★★★★★</span> <b>{REV_R}</b> · {REV_N} Google reviews</a>
           <span><b>Pickup &amp; delivery</b> available in Miami-Dade</span>
           <span><b>Free quote</b> in 24h</span>
         </div>

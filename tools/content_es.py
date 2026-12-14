@@ -1,6 +1,7 @@
 """Spanish content. ES maps each English page path to its Spanish URL and copy.
 Reviews stay in their original language: they are verbatim quotes."""
 
+from reviews import GOOGLE_REVIEWS as REV_N, GOOGLE_RATING as REV_R
 _SP = "¿Atienden en español?"
 _SP_A = "Sí. Atendemos en español y en inglés."
 _C = "¿Cuánto cuesta"
@@ -760,7 +761,7 @@ PAIRS = [
   ('Searching for upholsterers near me or furniture upholstery near me? Our Miami upholstery shop serves:', '¿Buscas tapicería near me o un tapicero cerca de mí? Nuestra tapicería de muebles en Miami atiende:'),
   ('Text us — fastest reply', 'Escríbenos: respuesta rápida'),
   ('Text us', 'Escríbenos'),
-  (' · 12 Google reviews', ' · 12 reseñas en Google'),
+  (f' · {REV_N} Google reviews', f' · {REV_N} reseñas en Google'),
   ('<b>10+ years</b> in Miami-Dade', '<b>Más de 10 años</b> en Miami-Dade'),
   ('<b>Free quote</b> in 24h', '<b>Cotización gratis</b> en 24 h'),
   ('<b>Pickup &amp; delivery</b> available in Miami-Dade', '<b>Recogida y entrega</b> disponibles en Miami-Dade'),
@@ -787,7 +788,7 @@ PAIRS = [
   ('alt="Furniture upholstery Miami – reupholstered sofa and cushions by MIAN House &amp; Decor"', 'alt="Tapicería de muebles en Miami: sofá retapizado y cojines de MIAN House &amp; Decor"'),
   ('alt="Mercedes Ruiz cutting fabric in the MIAN workshop in Miami"', 'alt="Mercedes Ruiz cortando tela en el taller de MIAN en Miami"'),
   ('What Miami <span class="hl">says</span>', 'Lo que dice <span class="hl">Miami</span>'),
-  ('4.7 out of 5 from 12 reviews on Google.', '4.7 de 5 en 12 reseñas de Google. Las reseñas se muestran en su idioma original.'),
+  (f'{REV_R} out of 5 from {REV_N} reviews on Google.', f'{REV_R} de 5 en {REV_N} reseñas de Google. Las reseñas se muestran en su idioma original.'),
   ('aria-label="5 out of 5 stars"', 'aria-label="5 de 5 estrellas"'),
   ('Google review · a month ago', 'Reseña de Google'), ('Google review · 4 months ago', 'Reseña de Google'), ('Google review · 8 months ago', 'Reseña de Google'),
   ('Google review', 'Reseña de Google'),
