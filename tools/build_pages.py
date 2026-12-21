@@ -181,7 +181,7 @@ PAGES = [
   dict(
     path="drapery", kind="service", service="Custom drapes and curtains",
     title="Custom Drapes Miami | Made to Measure &amp; Installed | MIAN",
-    desc="Drapes in Miami, sewn to measure in our own workshop: euro pleat, pinch pleat, sheer, blackout &amp; outdoor. We measure and install. Free quote in 24h.",
+    desc="Drapes in Miami sewn to measure in our own workshop: linen, euro pleat, pinch pleat, sheer, blackout &amp; outdoor. We measure and install. Free quote in 24h.",
     eyebrow="Drapery · Miami-Dade",
     h1="Custom Drapes &amp; Curtains in Miami",
     lede="Custom drapes and custom curtains in Miami: euro pleat and pinch pleat drapes, sheers and blackouts sewn in our workshop for tall windows, sliding doors and covered patios. Made to measure curtains, installed by us. Free quote in 24 hours.",
@@ -417,7 +417,7 @@ PAGES = [
   ),
   dict(
     path="commercial", kind="service", service="Commercial upholstery",
-    title="Commercial Upholstery in Miami | Restaurants, Hotels &amp; Offices | MIAN",
+    title="Commercial Upholstery Miami | Restaurants &amp; Hotels | MIAN",
     desc="Commercial upholstery in Miami-Dade: restaurant booths and banquettes, dining chairs, hotel and office seating, marine cushions. Contract-grade fabrics.",
     eyebrow="Commercial · Miami-Dade",
     h1="Commercial Upholstery in Miami",
@@ -616,7 +616,7 @@ AREA_IMG = {"coral-gables": "boucle-armchair.jpg", "doral": "dining-chairs.jpg",
 for slug, (name, p1, p2) in AREA_COPY.items():
     PAGES.append(dict(
         path=f"areas/{slug}", kind="area", area=name,
-        title=f"Upholstery &amp; Reupholstery in {name}, FL | MIAN House &amp; Decor",
+        title=f"Upholstery &amp; Reupholstery in {name}, FL | MIAN",
         desc=f"Furniture reupholstery, custom upholstery and made-to-measure drapery in {name}, FL. Free quote in 24h, se habla español. (786) 348-8650.",
         eyebrow=f"Serving {name}",
         h1=f"Upholstery &amp; Reupholstery in {name}",

@@ -675,7 +675,7 @@ AREA_ES = {
 
 AREA_ES_META = {
   "north-miami-beach": dict(
-    title="Tapicería en North Miami Beach, FL | Tapicero y Cortinas | MIAN",
+    title="Tapicero en North Miami Beach, FL | Cortinas | MIAN",
     desc="Tapicería en North Miami Beach: retapizado de sofás, sillas y cabeceros y cortinas a medida. Recogida y entrega, cotización gratis en 24 h. Se habla español.",
     h1="Tapicería en North Miami Beach",
     lede="Retapizado, tapicería a medida y cortinas para casas, condominios y negocios en North Miami Beach, hechos en nuestro taller de Miami. Recogida y entrega disponibles. Cotización gratis en 24 horas.",
