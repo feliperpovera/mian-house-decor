@@ -8,6 +8,52 @@ _C = "¿Cuánto cuesta"
 
 ES = {}
 
+ES["upholstery/reupholstery-fabric-yardage-chart"] = dict(
+  path="es/tapiceria/cuanta-tela-para-tapizar", service="Retapizado de muebles", crumb="Tabla de Tela",
+  title="¿Cuánta Tela para Tapizar un Sofá o Silla? Tabla | MIAN",
+  desc="Cuánta tela se necesita para tapizar un sofá, una silla, una otomana o un seccional. Tabla en yardas y metros, adicionales por estampado y fuentes.",
+  eyebrow="Tapicería · Guía",
+  h1="Cuánta Tela se Necesita para Tapizar un Sofá o una Silla",
+  lede="Un sofá de tres puestos suele llevar entre 14 y 20 yardas de tela de 54 pulgadas; una silla de comedor, entre 1,5 y 3. Aquí está la tabla completa, con fuentes.",
+  hero_alt="Sofá de terciopelo azul tapizado en el taller de MIAN en Miami",
+  body="""
+<h2>Tabla de yardas por mueble</h2>
+<table class="tbl">
+<thead><tr><th>Mueble</th><th>Yardas (tela de 54 pulgadas)</th><th>Metros</th></tr></thead>
+<tbody>
+<tr><td>Silla de comedor, asiento y respaldo</td><td>1,5 a 3</td><td>1,4 a 2,7</td></tr>
+<tr><td>Silla de comedor con brazos</td><td>4 a 5</td><td>3,7 a 4,6</td></tr>
+<tr><td>Sillón de orejas</td><td>5 a 8</td><td>4,6 a 7,3</td></tr>
+<tr><td>Butaca</td><td>5 a 8</td><td>4,6 a 7,3</td></tr>
+<tr><td>Otomana</td><td>2,5 a 4</td><td>2,3 a 3,7</td></tr>
+<tr><td>Sofá de dos puestos</td><td>10 a 14</td><td>9,1 a 12,8</td></tr>
+<tr><td>Sofá de tres puestos</td><td>14 a 20</td><td>12,8 a 18,3</td></tr>
+<tr><td>Seccional</td><td>22 a 34 o más</td><td>20,1 a 31,1 o más</td></tr>
+</tbody>
+</table>
+<p>Los rangos son para tela lisa, sin repetición de estampado. Comparamos las tablas de <a href="https://cdn.shopify.com/s/files/1/1526/7487/files/RevolutionReupholsteryGuide_8b8ecc6d-32bf-4f4a-a43b-4754aa12aed5.jpg" target="_blank" rel="noopener">Revolution Fabrics</a>, <a href="https://www.interiordecorating.com/help/upholstery-yardage-chart.html" target="_blank" rel="noopener">InteriorDecorating</a> y <a href="https://secure.img1-fg.wfcdn.com/docresources/1441/33/331755.pdf" target="_blank" rel="noopener">una guía de fabricante publicada por Wayfair</a>. Las tablas difieren en varias yardas para el mismo mueble: compra la tela solo después de medir el tuyo.</p>
+<h2>Cuándo necesitas más tela</h2>
+<ul>
+  <li><b>Estampado con repetición</b> — suma entre 10 y 25 por ciento. Una repetición de 18 pulgadas suma cerca de 20 por ciento.</li>
+  <li><b>Tela con dirección</b>, como el terciopelo — suma otro 10 a 15 por ciento.</li>
+  <li><b>Vivos</b> — entre media yarda y una yarda.</li>
+</ul>
+<p>Fuente de estos adicionales: <a href="https://revolutionfabrics.com/blogs/gotcha-covered/upholstery-fabric-calculator" target="_blank" rel="noopener">Revolution Fabrics</a>.</p>
+<h2>Qué medir antes de comprar</h2>
+<ol>
+  <li>El ancho de la tela. Las tablas suponen 54 pulgadas.</li>
+  <li>La repetición vertical y horizontal del estampado.</li>
+  <li>El número de cojines sueltos.</li>
+  <li>Faldones, botones, capitoné y vivos.</li>
+</ol>
+<h2>¿Traes tu propia tela?</h2>
+<p>Envíanos una foto del mueble y el ancho de la tela antes de comprarla. Mira <a href="/es/tapiceria/tapizar-sofa-miami/">tapizar un sofá</a> y <a href="/es/tapiceria/tapizar-sillas-miami/">tapizar sillas</a> en Miami.</p>
+""",
+  faq=[("¿Cuánta tela se necesita para tapizar un sofá?", "Un sofá de tres puestos suele llevar entre 14 y 20 yardas de tela lisa de 54 pulgadas. Suma entre 10 y 25 por ciento si el estampado se repite."),
+       ("¿Cuánta tela lleva una silla de comedor?", "Con asiento y respaldo tapizados, entre 1,5 y 3 yardas. Con brazos, calcula de 4 a 5."),
+       ("¿Cuánta tela adicional pide un estampado?", "Entre 10 y 25 por ciento más, según el tamaño de la repetición.")],
+)
+
 ES["upholstery"] = dict(
   path="es/tapiceria", service="Tapicería y retapizado de muebles", crumb="Tapicería",
   title="Tapicería de Muebles en Miami | Tapicero y Retapizado | MIAN",

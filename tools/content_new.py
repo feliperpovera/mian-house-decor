@@ -6,6 +6,52 @@ _SP_A = "Sí. Atendemos en español e inglés."
 
 NEW_PAGES = [
   dict(
+    path="upholstery/reupholstery-fabric-yardage-chart", kind="service", service="Furniture reupholstery",
+    parent=("Upholstery", "/upholstery/"), crumb="Fabric Yardage Chart",
+    title="Reupholstery Fabric Yardage Chart: Sofa, Chair | MIAN",
+    desc="How many yards of fabric to reupholster a sofa, chair, ottoman or sectional. Chart by piece, extra for pattern repeat, and what to measure. With sources.",
+    eyebrow="Upholstery · Guide",
+    h1="How Much Fabric to Reupholster a Sofa or Chair",
+    lede="A three-seat sofa usually takes 14 to 20 yards of 54-inch fabric, and a dining chair takes 1.5 to 3. Here is the full chart, with sources.",
+    hero_img=("blue-velvet-sofa.jpg", "Blue velvet sofa upholstered in the MIAN workshop in Miami"),
+    body="""
+<h2>Yardage chart by piece</h2>
+<table class="tbl">
+<thead><tr><th>Piece</th><th>Yards of 54-inch fabric</th></tr></thead>
+<tbody>
+<tr><td>Dining chair, seat and back</td><td>1.5 to 3</td></tr>
+<tr><td>Dining chair with arms</td><td>4 to 5</td></tr>
+<tr><td>Wing chair</td><td>5 to 8</td></tr>
+<tr><td>Club chair</td><td>5 to 8</td></tr>
+<tr><td>Ottoman</td><td>2.5 to 4</td></tr>
+<tr><td>Loveseat</td><td>10 to 14</td></tr>
+<tr><td>Three-seat sofa</td><td>14 to 20</td></tr>
+<tr><td>Sectional</td><td>22 to 34 or more</td></tr>
+</tbody>
+</table>
+<p>These ranges are for plain fabric with no pattern repeat. We compared charts from <a href="https://cdn.shopify.com/s/files/1/1526/7487/files/RevolutionReupholsteryGuide_8b8ecc6d-32bf-4f4a-a43b-4754aa12aed5.jpg" target="_blank" rel="noopener">Revolution Fabrics</a>, <a href="https://www.interiordecorating.com/help/upholstery-yardage-chart.html" target="_blank" rel="noopener">InteriorDecorating</a> and <a href="https://secure.img1-fg.wfcdn.com/docresources/1441/33/331755.pdf" target="_blank" rel="noopener">a furniture-maker guide hosted by Wayfair</a>. Charts disagree by several yards on the same piece, so order only after someone measures yours.</p>
+<h2>When you need more fabric</h2>
+<ul>
+  <li><b>Pattern repeat</b> — add 10 to 25 percent. An 18-inch repeat adds about 20 percent.</li>
+  <li><b>Directional fabric</b>, such as velvet — add another 10 to 15 percent.</li>
+  <li><b>Welting</b> — half a yard to one yard.</li>
+</ul>
+<p>Source for these extras: <a href="https://revolutionfabrics.com/blogs/gotcha-covered/upholstery-fabric-calculator" target="_blank" rel="noopener">Revolution Fabrics</a>.</p>
+<h2>What to measure before you buy</h2>
+<ol>
+  <li>The width of the fabric. Charts assume 54 inches.</li>
+  <li>The vertical and horizontal repeat of the pattern.</li>
+  <li>The number of loose cushions.</li>
+  <li>Skirts, buttons, tufting and welting.</li>
+</ol>
+<h2>Bringing your own fabric?</h2>
+<p>Send us a photo of the piece and the fabric width before you order. See <a href="/upholstery/sofa-reupholstery-miami/">sofa reupholstery</a> and <a href="/upholstery/chair-reupholstery-miami/">chair reupholstery</a> in Miami.</p>
+""",
+    faq=[("How many yards of fabric do I need to reupholster a sofa?", "A three-seat sofa usually takes 14 to 20 yards of plain 54-inch fabric. Add 10 to 25 percent for a pattern repeat."),
+         ("How much fabric do I need for a dining chair?", "A dining chair with an upholstered seat and back usually takes 1.5 to 3 yards. With arms, plan for 4 to 5."),
+         ("How much extra fabric do I need for a pattern?", "Plan for 10 to 25 percent more, depending on the size of the repeat.")],
+  ),
+  dict(
     path="upholstery/sofa-reupholstery-miami", kind="service", service="Sofa and sectional reupholstery",
     parent=("Upholstery", "/upholstery/"), crumb="Sofa Reupholstery",
     title="Sofa Reupholstery in Miami | Couches &amp; Sectionals | MIAN",
