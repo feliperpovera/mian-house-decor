@@ -123,7 +123,7 @@ PAGES = [
     body="""
 <h2>Reupholstery that brings good furniture back</h2>
 <p>A well-built frame outlasts its fabric by decades. Reupholstering keeps that frame and replaces everything that wears out: the fabric, the foam and padding, and — where they need it — the springs and webbing. You end up with a piece that fits your room and your taste, built to last another long run.</p>
-<p>Every piece is measured, cut and sewn in our own workshop at 1 NW 62nd St in Miami. You talk directly to the people doing the work, from the first photo to delivery.</p>
+<p>Every piece is measured, cut and sewn in our own <a href="/">Miami upholstery</a> workshop at 1 NW 62nd St. You talk directly to the people doing the work, from the first photo to delivery.</p>
 <h2>Reupholster or buy new?</h2>
 <p>If the frame is solid, reupholstering is usually worth it. If the frame is broken or poorly built, buying new usually is. Send a photo and we will tell you which one fits your piece.</p>
 <table class="tbl">
@@ -632,7 +632,7 @@ for slug, (name, p1, p2) in AREA_COPY.items():
   <li><a href="/drapery/"><b>Custom drapery &amp; curtains</b></a> — pleated drapes, sheers, blackout and outdoor curtains</li>
   <li><a href="/commercial/"><b>Commercial upholstery</b></a> — restaurants, hotels, offices and boats</li>
 </ul>
-<p>Everything is made in our workshop at 1 NW 62nd St, Miami. Pickup and delivery are available, and you get a written quote within 24 hours of sending us a photo.</p>
+<p>Everything is made in our <a href="/">upholstery shop in Miami</a>, at 1 NW 62nd St. Pickup and delivery are available, and you get a written quote within 24 hours of sending us a photo.</p>
 """,
         steps=None, gallery=None,
         faq=[(f"Do you pick up furniture in {name}?", f"Yes. Pickup and delivery are available in {name} and across Miami-Dade."),
